@@ -203,6 +203,11 @@ name = "3-Bedroom Grand Villa"
 category_id = "category_room_three"
 
 [[rooms]]
+room_id = "room_3_1_story"
+name = "3-Bedroom Grand Villa - 1 Story"
+category_id = "category_room_three"
+
+[[rooms]]
 room_id = "room_cottage"
 name = "3-Bedroom Beach Cottage"
 category_id = "category_room_three"
