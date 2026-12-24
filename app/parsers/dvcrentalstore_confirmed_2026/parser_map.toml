@@ -60,6 +60,7 @@ key = "roomType"
 "Inn Room" = "room_inn"
 "Treehouse" = "room_treehouse"
 "Beach Cottage" = "room_cottage"
+"3 Bedroom Cottage" = "room_cottage"
 
 [views]
 key  = "view"
